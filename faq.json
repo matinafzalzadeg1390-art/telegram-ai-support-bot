@@ -1,0 +1,5 @@
+[
+  {"q": "What are your opening hours?", "aliases": ["when are you open", "ساعت کاری", "ساعت کاری شما چیه"], "a": "We're open Saturday to Thursday, 9:00 to 21:00."},
+  {"q": "How much is delivery?", "aliases": ["delivery cost", "هزینه ارسال چقدره"], "a": "Delivery is free for orders over the minimum; otherwise a flat fee applies."},
+  {"q": "How can I track my order?", "aliases": ["where is my order", "سفارشم کجاست"], "a": "Send your order number and we'll check it for you."}
+]
